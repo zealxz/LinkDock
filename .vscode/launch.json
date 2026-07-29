@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:远程手机连接}",
+            "name": "Debug RemotePhoneLink",
+            "target": "RemotePhoneLink",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug RemotePhoneLink"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:远程手机连接}",
+            "name": "Release RemotePhoneLink",
+            "target": "RemotePhoneLink",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release RemotePhoneLink"
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light appearance: warm-white ramp matching the macOS desktop client. -->
+    <color name="app_background">#FFF8F5EF</color>
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="surface_emphasis">#FFEFF4FF</color>
+    <color name="text_primary">#FF17191F</color>
+    <color name="text_secondary">#FF6D737C</color>
+    <color name="brand_blue">#FF2C7DFE</color>
+    <color name="button_text">#FFFFFFFF</color>
+    <color name="status_green">#FF22C55E</color>
+    <color name="status_orange">#FFF59E0B</color>
+    <color name="divider">#1417191F</color>
+</resources>

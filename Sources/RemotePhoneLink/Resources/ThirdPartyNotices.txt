@@ -1,0 +1,13 @@
+LinkDock使用以下第三方组件：
+
+1. scrcpy
+   Copyright (C) 2018 Genymobile
+   Copyright (C) 2018-2026 Romain Vimont
+   License: Apache License 2.0
+   Source: https://github.com/Genymobile/scrcpy
+
+2. Android SDK Platform-Tools (adb)
+   Copyright Google LLC
+   Source: https://developer.android.com/tools/releases/platform-tools
+
+打包脚本仅从上述官方来源获取组件。发布给其他用户前，应复核并随包保留下载内容中的完整许可证文件。

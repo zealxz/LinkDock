@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark appearance: warm graphite ramp matching the macOS dark mode. -->
+    <color name="app_background">#FF1D1D20</color>
+    <color name="card_background">#FF2D2D31</color>
+    <color name="surface_emphasis">#FF1B2230</color>
+    <color name="text_primary">#FFEEEEF1</color>
+    <color name="text_secondary">#FFA0A5AD</color>
+    <color name="brand_blue">#FF5192FF</color>
+    <color name="button_text">#FFFFFFFF</color>
+    <color name="status_green">#FF3CD475</color>
+    <color name="status_orange">#FFFAAF31</color>
+    <color name="divider">#1AFFFFFF</color>
+</resources>
